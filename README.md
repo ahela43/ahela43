@@ -12,7 +12,7 @@ I build real-time monitoring systems that connect hardware to the web, from ESP3
 - Python, FastAPI
 
 **Frontend**
-- JavaScript, TypeScript, React
+- HTML, CSS, JavaScript, TypeScript, React
 
 **Databases & Reporting**
 - SQL Server, PostgreSQL
