@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Amr Saleh 👋
 
-<!--
-**ahela43/ahela43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IoT & Embedded Systems Developer based in Kuwait, working in IT.
+I build real-time monitoring systems that connect hardware to the web, from ESP32 devices in the field to dashboards, databases, and reports.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Embedded / IoT**
+- ESP32
+
+**Backend**
+- Python, FastAPI
+
+**Frontend**
+- JavaScript, TypeScript, React
+
+**Databases & Reporting**
+- SQL Server, PostgreSQL
+- SSRS Reports
+
+**Tools**
+- Docker, Git, GitHub
+
+## 🚀 Featured Project
+
+### [Motors Monitor](https://github.com/ahela43/motors-monitor)
+Real-time motor monitoring system using ESP32, with live telemetry, fault diagnosis, a FastAPI backend, and a React dashboard.
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/amr-saleh-69b7283a6
