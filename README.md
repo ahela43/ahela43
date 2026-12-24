@@ -6,7 +6,8 @@ I build real-time monitoring systems that connect hardware to the web, from ESP3
 ## 🛠️ Tech Stack
 
 **Embedded / IoT**
-- ESP32
+- ESP32, Arduino Uno, Arduino Nano, C++
+- Sensors, actuators, and hardware interfacing
 
 **Backend**
 - Python, FastAPI
