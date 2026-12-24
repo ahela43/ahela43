@@ -7,7 +7,7 @@ I build real-time monitoring systems that connect hardware to the web, from ESP3
 
 
 **Backend**
-- Python, FastAPI
+- Python, FastAPI, Flask
 
 **Frontend**
 - HTML, CSS, JavaScript, TypeScript, React
